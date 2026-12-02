@@ -8,4 +8,13 @@ ydata = data[:,1]
 plt.scatter(xdata,ydata)
 plt.show()
 
+def f(x, a, b, c, d):
+    return a * x**3 + b * x**2 + c * x + d
 
+fit = curve_fit(f, xdata, ydata)
+print(fit[0])
+a = fit[0][0]
+b = fit[0][1]
+c = fit[0][2]
+d = fit[0][3]
+print(f"{a} x^3 + {b} x^2 + {c} x + {d})")
