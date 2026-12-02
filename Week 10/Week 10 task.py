@@ -18,3 +18,10 @@ b = fit[0][1]
 c = fit[0][2]
 d = fit[0][3]
 print(f"{a} x^3 + {b} x^2 + {c} x + {d})")
+
+plt.scatter(xdata,ydata) 
+plt.plot(xdata, f(xdata, a, b, c, d))
+plt.xlabel("x-axis")
+plt.ylabel("y-axis")
+plt.title("Curve Data Graph")
+plt.show()
