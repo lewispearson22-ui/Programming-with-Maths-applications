@@ -2,15 +2,16 @@
 
 ## Assingment Details
 
-Lewis Pearson
+My name is: Lewis Pearson
 
-c5022798
+My Student Number is: c5022798
 
-Mathematical and Statistical Methods. These are my answers to the coursework.
+The module is: Mathematical and Statistical Methods. These are my answers to the coursework.
 
 ## Submission Files
 
-(c5022798-Q1.py)
+c5022798-Q1.py
+
 
 ## AI Transparity Scale declaration
 
