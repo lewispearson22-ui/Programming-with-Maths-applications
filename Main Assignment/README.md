@@ -1,6 +1,6 @@
 # Coursework Submission
 
-## Assingment Details
+## Assignment Details
 
 My name is: Lewis Pearson
 
